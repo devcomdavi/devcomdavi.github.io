@@ -55,7 +55,7 @@ const PROJECTS = [
     title: "Mix Manager",
     context: "SaaS para restaurantes · piloto no Mix Arretado",
     description: "Fichas técnicas com custo, margem e CMV calculados na hora, estoque, compras, produção, perdas e lista de compras automática. Multi-tenant com isolamento por RLS, documentado e auditado (segurança e LGPD) com as minhas skills.",
-    stack: ["React PWA", "Supabase", "PostgreSQL · RLS", "Edge Functions", "Cloudflare"],
+    stack: ["React PWA", "Supabase", "PostgreSQL · RLS", "Edge Functions · TypeScript", "Cloudflare"],
     video: "videos/mix-manager.mp4",
     poster: "videos/mix-manager.jpg",
     icon: 'utensils'

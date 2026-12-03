@@ -34,7 +34,7 @@ const PROJECTS = [
     id: 1,
     title: "Obra Manager",
     context: "EALI · Construtora Techne · em produção",
-    description: "Sistema de gestão de obras usado por diretoria, engenharia, arquitetura, segurança do trabalho, equipamentos e financeiro: planejamento com Gantt e LOB, compras com dupla aprovação, estoque, diário de obra, FVS, medições e financeiro por obra. Assumi e evoluo o sistema com Claude Code (220+ commits).",
+    description: "Sistema de gestão de obras usado por diretoria, engenharia, arquitetura, segurança do trabalho, equipamentos e financeiro: planejamento com Gantt e LOB, compras com dupla aprovação, estoque, diário de obra, FVS, medições e financeiro por obra. Assumi e evoluo o sistema com meus conhecimentos de programação e com uso do Claude Code (220+ commits).",
     stack: ["Next.js", "TypeScript", "Supabase", "Resend", "Claude Code"],
     video: "videos/obra-manager.mp4",
     poster: "videos/obra-manager.jpg",
@@ -478,7 +478,7 @@ export default function App() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
             <div className={`space-y-6 ${t.textSec} leading-relaxed text-lg`}>
               <p className={`hover:${t.text} transition-colors`}>
-                Sou estudante de Sistemas para Internet no IFPB e trabalho na área tech da <strong className="text-blue-500">EALI Marketing</strong>, onde uso IA como ferramenta principal: <strong className="text-blue-500">Claude Code, API da Anthropic e MCP</strong>.
+                Sou estudante de Sistemas para Internet no IFPB e trabalho na área tech da <strong className="text-blue-500">EALI Marketing</strong>, onde uso meus conhecimentos na programação e IA como ferramenta para acelerar o código: <strong className="text-blue-500">Claude Code</strong>.
               </p>
               <p className={`hover:${t.text} transition-colors`}>
                 Coloco em produção sistemas para clientes, dashboards integrados ao CRM (GoHighLevel), agentes de atendimento no WhatsApp e automações, e cuido da infraestrutura em VPS. Também crio minhas próprias ferramentas de IA: skills open source que documentam e auditam (segurança e LGPD) tudo o que construo.
@@ -539,7 +539,7 @@ export default function App() {
             
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               {[
-                { name: 'Claude Code', icon: <ClaudeLogo size={40} />, desc: 'API Anthropic · MCP' },
+                { name: 'Claude Code', icon: <ClaudeLogo size={40} />},
                 { name: 'Python', imgSrc: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg' },
                 { name: 'Java', imgSrc: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg' },
                 { name: 'JavaScript', imgSrc: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg' },
